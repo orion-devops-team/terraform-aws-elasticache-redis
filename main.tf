@@ -31,8 +31,7 @@ locals {
 }
 
 module "aws_security_group" {
-  source  = "cloudposse/security-group/aws"
-  version = "1.0.1"
+  source  = "git::https://github.com/orion-devops-team/terraform-aws-security-group.git?ref=fix/remove_support_ipv6"
 
   enabled = local.create_security_group
 
